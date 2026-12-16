@@ -1,0 +1,70 @@
+  <div id="map"></div>
+
+  <header class="floating-topbar">
+    <div class="brand-block">
+      <div class="brand-title-row">
+        <span class="pulse-dot"></span>
+        <h1>Javier, Leyte Hazard &amp;    Evacuation Center Locations</h1>
+      </div>
+      <p>DRRM Spatial Decision Portal &bull; Region VIII (Eastern Visayas)</p>
+    </div>
+    <div class="meta-pills">
+      <span class="meta-pill">WGS 84 (EPSG:4326)</span>
+    </div>
+  </header>
+
+  <aside class="floating-drawer">
+    <section class="glass-card cmd-highlight">
+      <h2>Municipal Command Compound</h2>
+      <p class="cmd-title">Javier Municipal Hall / MDRRMO (New Bldg.)</p>
+      <p class="cmd-coords">10.79443&deg; N, 124.93571&deg; E (10&deg;47&prime;40&Prime;N, 124&deg;56&prime;09&Prime;E)</p>
+      <p class="cmd-sub"><strong>Old Municipal Bldg.:</strong> 10.79422&deg; N, 124.93597&deg; E</p>
+      <button id="btn-reset-view" class="btn-editorial">Center on Javier</button>
+    </section>
+
+    <section class="glass-card">
+      <h2>Layer &amp; Risk Controls</h2>
+      <div class="checkbox-stack">
+        <label><input type="checkbox" class="layer-filter" value="Flood" checked /> Flood-Prone Zones (6)</label>
+        <label><input type="checkbox" class="layer-filter" value="Landslide" checked /> Landslide-Prone Areas (6)</label>
+        <label><input type="checkbox" class="layer-filter" value="Evacuation Center" checked /> Evacuation Centers (5)</label>
+      </div>
+      <div class="select-wrap">
+        <label for="risk-filter">Susceptibility / Status Filter:</label>
+        <select id="risk-filter">
+          <option value="ALL">Show All Levels</option>
+          <option value="High">High Risk Only</option>
+          <option value="Moderate">Moderate Risk Only</option>
+          <option value="Low">Low Risk Only</option>
+          <option value="Safe">Safe (Evacuation Centers)</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>Map Legend</h2>
+      <ul class="legend-grid">
+        <li><span class="leg-min min-circle"></span> Flood-Prone Zone (Translucent Ring)</li>
+        <li><span class="leg-min min-diamond"></span> Landslide-Prone Area (Outlined Diamond)</li>
+        <li><span class="leg-min min-square"></span> Designated Shelter (Rounded Square)</li>
+        <li><span class="leg-min min-hub"></span> Municipal Evacuation Hub (Double Ring)</li>
+        <li><span class="leg-min min-cmd-new"></span> Municipal Hall / MDRRMO (New Bldg.)</li>
+        <li><span class="leg-min min-cmd-old"></span> Old Municipal Building (Compound)</li>
+      </ul>
+      <div class="risk-bar">
+        <span class="r-tag r-high">High</span>
+        <span class="r-tag r-mod">Moderate</span>
+        <span class="r-tag r-low">Low</span>
+        <span class="r-tag r-safe">Safe</span>
+      </div>
+    </section>
+
+    <section class="glass-card list-card">
+      <h2>Directory (<span id="feature-count">0</span>)</h2>
+      <ul id="feature-list" class="dir-list"></ul>
+    </section>
+
+    <footer class="drawer-footer">
+      <span>Geodetic Engineering &bull; Javier, Leyte</span>
+      <span>Sources: Javier MDRRMO, MGB VIII, DPWH &amp; DepEd</span>
+    </footer>
